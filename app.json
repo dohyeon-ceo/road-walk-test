@@ -1,12 +1,14 @@
 {
   "expo": {
-    "name": "30분 걷기",
+    "name": "WalkTest",
     "slug": "road-walk-test",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "platforms": ["ios"],
+    "platforms": [
+      "ios"
+    ],
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -20,6 +22,8 @@
         "usesNonExemptEncryption": false
       },
       "infoPlist": {
+        "CFBundleDisplayName": "30분 걷기",
+        "CFBundleName": "30분 걷기",
         "NSLocationWhenInUseUsageDescription": "걸은 길을 지도에 그리려고 위치를 씁니다.",
         "NSLocationAlwaysAndWhenInUseUsageDescription": "폰을 잠그고 주머니에 넣어도 걸은 길이 끊기지 않게 기록하려고 위치를 씁니다.",
         "NSLocationAlwaysUsageDescription": "폰을 잠그고 주머니에 넣어도 걸은 길이 끊기지 않게 기록하려고 위치를 씁니다.",
