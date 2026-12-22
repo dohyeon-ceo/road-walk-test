@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "30분 걷기",
+    "slug": "road-walk-test",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios"],
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "bundleIdentifier": "com.dohyeonceo.walktest",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "걸은 길을 지도에 그리려고 위치를 씁니다.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "폰을 잠그고 주머니에 넣어도 걸은 길이 끊기지 않게 기록하려고 위치를 씁니다.",
+        "NSLocationAlwaysUsageDescription": "폰을 잠그고 주머니에 넣어도 걸은 길이 끊기지 않게 기록하려고 위치를 씁니다.",
+        "NSPhotoLibraryUsageDescription": "걷는 동안 찍은 사진만 그 길의 기록에 붙이려고 사진첩을 봅니다."
+      }
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "걸은 길을 지도에 그리려고 위치를 씁니다.",
+          "locationAlwaysAndWhenInUsePermission": "폰을 잠그고 주머니에 넣어도 걸은 길이 끊기지 않게 기록하려고 위치를 씁니다.",
+          "locationAlwaysPermission": "폰을 잠그고 주머니에 넣어도 걸은 길이 끊기지 않게 기록하려고 위치를 씁니다.",
+          "locationFullAccuracyPermission": "걸은 길을 정확하게 그리려면 정확한 위치가 필요합니다.",
+          "motionUsagePermission": false,
+          "isIosBackgroundLocationEnabled": true
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "걷는 동안 찍은 사진만 그 길의 기록에 붙이려고 사진첩을 봅니다.",
+          "savePhotosPermission": false
+        }
+      ],
+      "expo-sqlite",
+      "expo-maps"
+    ]
+  }
+}
